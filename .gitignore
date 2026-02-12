@@ -1,0 +1,9 @@
+/*
+
+!.gitignore
+!hypr/
+!jj/
+!nvim/
+!starship.toml
+!walker/
+!waybar/

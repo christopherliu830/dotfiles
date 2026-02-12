@@ -1,0 +1,145 @@
+@import "../../../omarchy/current/theme/walker.css";
+
+* {
+  all: unset;
+}
+
+* {
+  font-family: 'iA Writer Quattro V';
+  font-style: normal;
+  font-size: 16px;
+  color: @text;
+}
+
+scrollbar {
+  opacity: 0;
+}
+
+.normal-icons {
+  -gtk-icon-size: 16px;
+}
+
+.large-icons {
+  -gtk-icon-size: 24px;
+}
+
+.app-container {
+  min-height: 800px;
+  max-height: 800px;
+  min-width: 800px;
+  max-width: 800px;
+}
+
+.box-wrapper {
+  background: alpha(@base, 0.95);
+  border: 2px solid @border;
+  border-radius: 8px;
+  box-shadow: 
+    0 0 1px alpha(@base , 0.28),
+    0 0 2px alpha(@base , 0.26),
+    0 0 4px alpha(@base , 0.24),
+    0 0 8px alpha(@base , 0.22),
+    0 0 16px alpha(@base , 0.20),
+    0 0 32px alpha(@base , 0.18),
+    0 0 64px alpha(@base , 0.16),
+    0 0 128px alpha(@base , 0.14);
+}
+
+.preview-box {
+}
+
+.box {
+}
+
+.search-container {
+  background: color-mix(in hsl, @base 90%, black 10%);
+  padding: 18px;
+}
+
+.input placeholder {
+  opacity: 0.5;
+}
+
+.input {
+}
+
+
+.input:focus,
+.input:active {
+  box-shadow: none;
+  outline: none;
+}
+
+
+.content-container {
+  margin: 0;
+  padding: 0;
+}
+
+
+.placeholder {
+  min-height: 0;
+}
+
+.scroll {
+  margin: 0;
+  padding: 0;
+}
+
+.list {
+}
+
+child,
+child > * {
+}
+
+child:hover .item-box {
+}
+
+child:selected .item-box {
+  background-color: #1a1a22;
+}
+
+child:selected .item-box * {
+  color: @selected-text;
+}
+
+.item-box {
+  transition: all 0.2s;
+  padding: 2px 0;
+  padding-left: 14px;
+}
+
+.item-text-box {
+  all: unset;
+  padding: 14px 0;
+}
+
+.item-text {
+}
+
+.item-subtext {
+  font-size: 0px;
+  min-height: 0px;
+  margin: 0px;
+  padding: 0px;
+}
+
+.item-image {
+  margin-right: 14px;
+  -gtk-icon-transform: scale(0.9);
+}
+
+.current {
+  font-style: italic;
+}
+
+.keybind-hints {
+  background: @background;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+.preview {
+}
+
